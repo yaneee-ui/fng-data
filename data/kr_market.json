@@ -1,102 +1,102 @@
 {
- "asof_kst": "2026-12-02 12:23",
+ "asof_kst": "2026-12-02 12:51",
  "date": "2026-12-02",
- "last_traded_kst": "2026-12-02 12:23",
+ "last_traded_kst": "2026-12-02 12:50",
  "marketStatus": "OPEN",
  "snapshot": "intraday",
  "note": "네이버증권(모바일 API) 기준. 시가총액 5,000억 원 이상 보통주(ETF·ETN 제외) 중 등락률 5.0% 이상이고 거래대금 100억 원 이상인 종목을 거래대금 큰 순으로 상위 20개. 신규상장 여부는 구분하지 않음. 가격은 조회 시점의 최신가라 snapshot이 after_hours이면 시간외 가격이 섞임.",
  "sectors_top": [
   {
    "name": "전기장비",
-   "pct": 5.87,
-   "rise": 32,
-   "fall": 0
+   "pct": 6.57,
+   "rise": 31,
+   "fall": 1
   },
   {
    "name": "전자장비와기기",
-   "pct": 4.19,
-   "rise": 50,
-   "fall": 50
-  },
-  {
-   "name": "판매업체",
-   "pct": 2.1,
-   "rise": 6,
-   "fall": 3
+   "pct": 4.47,
+   "rise": 46,
+   "fall": 51
   },
   {
    "name": "복합기업",
-   "pct": 2.05,
-   "rise": 11,
+   "pct": 2.21,
+   "rise": 12,
    "fall": 12
   },
   {
+   "name": "판매업체",
+   "pct": 2.18,
+   "rise": 6,
+   "fall": 5
+  },
+  {
    "name": "생명보험",
-   "pct": 1.89,
-   "rise": 2,
-   "fall": 1
-  },
-  {
-   "name": "무역회사와판매업체",
    "pct": 1.84,
-   "rise": 5,
-   "fall": 1
-  },
-  {
-   "name": "반도체와반도체장비",
-   "pct": 1.65,
-   "rise": 127,
-   "fall": 44
-  },
-  {
-   "name": "전문소매",
-   "pct": 1.62,
    "rise": 2,
    "fall": 1
   },
   {
    "name": "에너지장비및서비스",
-   "pct": 1.56,
+   "pct": 1.68,
    "rise": 19,
    "fall": 14
   },
   {
-   "name": "무선통신서비스",
-   "pct": 1.38,
+   "name": "반도체와반도체장비",
+   "pct": 1.59,
+   "rise": 133,
+   "fall": 36
+  },
+  {
+   "name": "전문소매",
+   "pct": 1.44,
    "rise": 2,
-   "fall": 1
+   "fall": 2
+  },
+  {
+   "name": "항공사",
+   "pct": 1.37,
+   "rise": 5,
+   "fall": 4
+  },
+  {
+   "name": "무역회사와판매업체",
+   "pct": 1.32,
+   "rise": 4,
+   "fall": 2
   }
  ],
  "sectors_bottom": [
   {
    "name": "소프트웨어",
-   "pct": -4.0,
-   "rise": 25,
+   "pct": -3.71,
+   "rise": 24,
    "fall": 43
   },
   {
    "name": "자동차",
-   "pct": -2.74,
+   "pct": -3.02,
    "rise": 1,
-   "fall": 9
+   "fall": 10
   },
   {
    "name": "가스유틸리티",
-   "pct": -2.3,
+   "pct": -2.47,
    "rise": 5,
    "fall": 7
   },
   {
-   "name": "백화점과일반상점",
-   "pct": -1.97,
-   "rise": 3,
-   "fall": 11
+   "name": "담배",
+   "pct": -2.04,
+   "rise": 0,
+   "fall": 1
   },
   {
-   "name": "전자제품",
-   "pct": -1.85,
-   "rise": 2,
-   "fall": 13
+   "name": "백화점과일반상점",
+   "pct": -1.84,
+   "rise": 5,
+   "fall": 9
   }
  ],
  "stocks_top": [
@@ -104,122 +104,122 @@
    "name": "삼성전기",
    "code": "009150",
    "market": "KOSPI",
-   "price": 997000.0,
-   "pct": 5.95,
-   "mcap_eok": 744696.0,
-   "value_eok": 6684.6,
-   "volume": 663511,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 998000.0,
+   "pct": 6.06,
+   "mcap_eok": 745443.0,
+   "value_eok": 7061.6,
+   "volume": 701269,
+   "localTradedAt": "2026-12-02T12:49:23+09:00"
   },
   {
    "name": "대원전선",
    "code": "006340",
    "market": "KOSPI",
-   "price": 10860.0,
-   "pct": 28.07,
-   "mcap_eok": 8516.0,
-   "value_eok": 2441.7,
-   "volume": 23333170,
-   "localTradedAt": "2026-12-02T12:22:04+09:00"
+   "price": 10870.0,
+   "pct": 28.18,
+   "mcap_eok": 8524.0,
+   "value_eok": 2511.0,
+   "volume": 23969075,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
   },
   {
    "name": "LS ELECTRIC",
    "code": "010120",
    "market": "KOSPI",
-   "price": 151100.0,
-   "pct": 6.94,
-   "mcap_eok": 226650.0,
-   "value_eok": 1331.2,
-   "volume": 871632,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 151900.0,
+   "pct": 7.5,
+   "mcap_eok": 227850.0,
+   "value_eok": 1394.3,
+   "volume": 913230,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "효성중공업",
    "code": "298040",
    "market": "KOSPI",
-   "price": 2102000.0,
-   "pct": 5.89,
-   "mcap_eok": 196002.0,
-   "value_eok": 1149.2,
-   "volume": 53595,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 2117000.0,
+   "pct": 6.65,
+   "mcap_eok": 197401.0,
+   "value_eok": 1219.7,
+   "volume": 56933,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   },
   {
    "name": "HPSP",
    "code": "403870",
    "market": "KOSDAQ",
-   "price": 44300.0,
-   "pct": 6.24,
-   "mcap_eok": 36459.0,
-   "value_eok": 1001.3,
-   "volume": 2235091,
-   "localTradedAt": "2026-12-02T12:22:20+09:00"
+   "price": 44250.0,
+   "pct": 6.12,
+   "mcap_eok": 36418.0,
+   "value_eok": 1048.8,
+   "volume": 2342566,
+   "localTradedAt": "2026-12-02T12:50:17+09:00"
   },
   {
    "name": "비나텍",
    "code": "126340",
    "market": "KOSDAQ",
-   "price": 124000.0,
-   "pct": 5.0,
-   "mcap_eok": 8904.0,
-   "value_eok": 878.0,
-   "volume": 673065,
-   "localTradedAt": "2026-12-02T12:22:19+09:00"
+   "price": 125200.0,
+   "pct": 6.01,
+   "mcap_eok": 8990.0,
+   "value_eok": 902.5,
+   "volume": 692698,
+   "localTradedAt": "2026-12-02T12:50:20+09:00"
   },
   {
    "name": "두산",
    "code": "000150",
    "market": "KOSPI",
-   "price": 669000.0,
-   "pct": 5.19,
-   "mcap_eok": 95248.0,
-   "value_eok": 853.1,
-   "volume": 124252,
-   "localTradedAt": "2026-12-02T12:21:20+09:00"
+   "price": 673000.0,
+   "pct": 5.82,
+   "mcap_eok": 95818.0,
+   "value_eok": 902.2,
+   "volume": 131564,
+   "localTradedAt": "2026-12-02T12:49:22+09:00"
   },
   {
    "name": "가온전선",
    "code": "000500",
    "market": "KOSPI",
-   "price": 268000.0,
-   "pct": 8.28,
-   "mcap_eok": 79804.0,
-   "value_eok": 837.2,
-   "volume": 303380,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 269500.0,
+   "pct": 8.89,
+   "mcap_eok": 80251.0,
+   "value_eok": 867.6,
+   "volume": 314708,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   },
   {
    "name": "산일전기",
    "code": "062040",
    "market": "KOSPI",
-   "price": 141600.0,
-   "pct": 10.02,
-   "mcap_eok": 43390.0,
-   "value_eok": 813.0,
-   "volume": 568588,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 142100.0,
+   "pct": 10.41,
+   "mcap_eok": 43543.0,
+   "value_eok": 854.3,
+   "volume": 597719,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
   },
   {
    "name": "미래에셋생명",
    "code": "085620",
    "market": "KOSPI",
-   "price": 25250.0,
-   "pct": 7.91,
-   "mcap_eok": 34133.0,
-   "value_eok": 779.7,
-   "volume": 3013751,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 25100.0,
+   "pct": 7.26,
+   "mcap_eok": 33930.0,
+   "value_eok": 791.1,
+   "volume": 3058798,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   },
   {
    "name": "세미파이브",
    "code": "490470",
    "market": "KOSDAQ",
-   "price": 15300.0,
-   "pct": 16.7,
-   "mcap_eok": 5251.0,
-   "value_eok": 508.1,
-   "volume": 3276505,
-   "localTradedAt": "2026-12-02T12:22:22+09:00"
+   "price": 15230.0,
+   "pct": 16.17,
+   "mcap_eok": 5227.0,
+   "value_eok": 519.9,
+   "volume": 3353564,
+   "localTradedAt": "2026-12-02T12:50:24+09:00"
   },
   {
    "name": "LS",
@@ -228,154 +228,86 @@
    "price": 208000.0,
    "pct": 9.99,
    "mcap_eok": 64896.0,
-   "value_eok": 418.2,
-   "volume": 197999,
-   "localTradedAt": "2026-12-02T12:21:23+09:00"
+   "value_eok": 445.2,
+   "volume": 210955,
+   "localTradedAt": "2026-12-02T12:49:23+09:00"
   },
   {
    "name": "한온시스템",
    "code": "018880",
    "market": "KOSPI",
-   "price": 3650.0,
-   "pct": 6.1,
-   "mcap_eok": 37458.0,
-   "value_eok": 316.0,
-   "volume": 8651583,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 3640.0,
+   "pct": 5.81,
+   "mcap_eok": 37356.0,
+   "value_eok": 326.5,
+   "volume": 8939648,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "일진전기",
    "code": "103590",
    "market": "KOSPI",
-   "price": 64100.0,
-   "pct": 7.37,
-   "mcap_eok": 30566.0,
-   "value_eok": 289.0,
-   "volume": 446719,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 64700.0,
+   "pct": 8.38,
+   "mcap_eok": 30852.0,
+   "value_eok": 302.9,
+   "volume": 468270,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "삼화콘덴서",
    "code": "001820",
    "market": "KOSPI",
-   "price": 88800.0,
-   "pct": 7.38,
-   "mcap_eok": 9231.0,
-   "value_eok": 274.3,
-   "volume": 306414,
-   "localTradedAt": "2026-12-02T12:22:00+09:00"
+   "price": 88500.0,
+   "pct": 7.01,
+   "mcap_eok": 9200.0,
+   "value_eok": 283.7,
+   "volume": 317071,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "LS머트리얼즈",
    "code": "417200",
    "market": "KOSDAQ",
-   "price": 11460.0,
-   "pct": 6.9,
-   "mcap_eok": 7753.0,
-   "value_eok": 269.9,
-   "volume": 2326411,
-   "localTradedAt": "2026-12-02T12:22:22+09:00"
+   "price": 11490.0,
+   "pct": 7.18,
+   "mcap_eok": 7773.0,
+   "value_eok": 275.6,
+   "volume": 2376238,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
   },
   {
    "name": "케이씨텍",
    "code": "281820",
    "market": "KOSPI",
-   "price": 104400.0,
-   "pct": 12.26,
-   "mcap_eok": 20670.0,
-   "value_eok": 191.6,
-   "volume": 188246,
-   "localTradedAt": "2026-12-02T12:21:20+09:00"
+   "price": 104900.0,
+   "pct": 12.8,
+   "mcap_eok": 20769.0,
+   "value_eok": 230.6,
+   "volume": 225181,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
   },
   {
    "name": "티에스이",
    "code": "131290",
    "market": "KOSDAQ",
-   "price": 188200.0,
-   "pct": 7.24,
-   "mcap_eok": 20818.0,
-   "value_eok": 182.4,
-   "volume": 95781,
-   "localTradedAt": "2026-12-02T12:22:21+09:00"
+   "price": 188100.0,
+   "pct": 7.18,
+   "mcap_eok": 20807.0,
+   "value_eok": 194.9,
+   "volume": 102456,
+   "localTradedAt": "2026-12-02T12:50:18+09:00"
   },
   {
-   "name": "젬백스",
-   "code": "082270",
+   "name": "피에스케이",
+   "code": "319660",
    "market": "KOSDAQ",
-   "price": 14340.0,
-   "pct": 5.21,
-   "mcap_eok": 6522.0,
-   "value_eok": 174.0,
-   "volume": 1230521,
-   "localTradedAt": "2026-12-02T12:22:21+09:00"
-  },
-  {
-   "name": "엑시콘",
-   "code": "092870",
-   "market": "KOSDAQ",
-   "price": 64600.0,
-   "pct": 5.04,
-   "mcap_eok": 8431.0,
-   "value_eok": 138.8,
-   "volume": 217141,
-   "localTradedAt": "2026-12-02T12:22:20+09:00"
-  }
- ],
- "stocks_pct_top": [
-  {
-   "name": "대원전선",
-   "code": "006340",
-   "market": "KOSPI",
-   "price": 10860.0,
-   "pct": 28.07,
-   "mcap_eok": 8516.0,
-   "value_eok": 2441.7,
-   "volume": 23333170,
-   "localTradedAt": "2026-12-02T12:22:04+09:00"
-  },
-  {
-   "name": "세미파이브",
-   "code": "490470",
-   "market": "KOSDAQ",
-   "price": 15300.0,
-   "pct": 16.7,
-   "mcap_eok": 5251.0,
-   "value_eok": 508.1,
-   "volume": 3276505,
-   "localTradedAt": "2026-12-02T12:22:22+09:00"
-  },
-  {
-   "name": "케이씨텍",
-   "code": "281820",
-   "market": "KOSPI",
-   "price": 104400.0,
-   "pct": 12.26,
-   "mcap_eok": 20670.0,
-   "value_eok": 191.6,
-   "volume": 188246,
-   "localTradedAt": "2026-12-02T12:21:20+09:00"
-  },
-  {
-   "name": "산일전기",
-   "code": "062040",
-   "market": "KOSPI",
-   "price": 141600.0,
-   "pct": 10.02,
-   "mcap_eok": 43390.0,
-   "value_eok": 813.0,
-   "volume": 568588,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
-  },
-  {
-   "name": "LS",
-   "code": "006260",
-   "market": "KOSPI",
-   "price": 208000.0,
-   "pct": 9.99,
-   "mcap_eok": 64896.0,
-   "value_eok": 418.2,
-   "volume": 197999,
-   "localTradedAt": "2026-12-02T12:21:23+09:00"
+   "price": 92600.0,
+   "pct": 5.71,
+   "mcap_eok": 26823.0,
+   "value_eok": 141.5,
+   "volume": 152215,
+   "localTradedAt": "2026-12-02T12:50:19+09:00"
   },
   {
    "name": "미코",
@@ -384,53 +316,121 @@
    "price": 21150.0,
    "pct": 8.91,
    "mcap_eok": 7068.0,
-   "value_eok": 133.6,
-   "volume": 617224,
-   "localTradedAt": "2026-12-02T12:22:22+09:00"
+   "value_eok": 139.3,
+   "volume": 644371,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
+  }
+ ],
+ "stocks_pct_top": [
+  {
+   "name": "대원전선",
+   "code": "006340",
+   "market": "KOSPI",
+   "price": 10870.0,
+   "pct": 28.18,
+   "mcap_eok": 8524.0,
+   "value_eok": 2511.0,
+   "volume": 23969075,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
+  },
+  {
+   "name": "세미파이브",
+   "code": "490470",
+   "market": "KOSDAQ",
+   "price": 15230.0,
+   "pct": 16.17,
+   "mcap_eok": 5227.0,
+   "value_eok": 519.9,
+   "volume": 3353564,
+   "localTradedAt": "2026-12-02T12:50:24+09:00"
+  },
+  {
+   "name": "케이씨텍",
+   "code": "281820",
+   "market": "KOSPI",
+   "price": 104900.0,
+   "pct": 12.8,
+   "mcap_eok": 20769.0,
+   "value_eok": 230.6,
+   "volume": 225181,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
+  },
+  {
+   "name": "산일전기",
+   "code": "062040",
+   "market": "KOSPI",
+   "price": 142100.0,
+   "pct": 10.41,
+   "mcap_eok": 43543.0,
+   "value_eok": 854.3,
+   "volume": 597719,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
+  },
+  {
+   "name": "LS",
+   "code": "006260",
+   "market": "KOSPI",
+   "price": 208000.0,
+   "pct": 9.99,
+   "mcap_eok": 64896.0,
+   "value_eok": 445.2,
+   "volume": 210955,
+   "localTradedAt": "2026-12-02T12:49:23+09:00"
+  },
+  {
+   "name": "미코",
+   "code": "059090",
+   "market": "KOSDAQ",
+   "price": 21150.0,
+   "pct": 8.91,
+   "mcap_eok": 7068.0,
+   "value_eok": 139.3,
+   "volume": 644371,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
   },
   {
    "name": "가온전선",
    "code": "000500",
    "market": "KOSPI",
-   "price": 268000.0,
-   "pct": 8.28,
-   "mcap_eok": 79804.0,
-   "value_eok": 837.2,
-   "volume": 303380,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
-  },
-  {
-   "name": "미래에셋생명",
-   "code": "085620",
-   "market": "KOSPI",
-   "price": 25250.0,
-   "pct": 7.91,
-   "mcap_eok": 34133.0,
-   "value_eok": 779.7,
-   "volume": 3013751,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
-  },
-  {
-   "name": "삼화콘덴서",
-   "code": "001820",
-   "market": "KOSPI",
-   "price": 88800.0,
-   "pct": 7.38,
-   "mcap_eok": 9231.0,
-   "value_eok": 274.3,
-   "volume": 306414,
-   "localTradedAt": "2026-12-02T12:22:00+09:00"
+   "price": 269500.0,
+   "pct": 8.89,
+   "mcap_eok": 80251.0,
+   "value_eok": 867.6,
+   "volume": 314708,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   },
   {
    "name": "일진전기",
    "code": "103590",
    "market": "KOSPI",
-   "price": 64100.0,
-   "pct": 7.37,
-   "mcap_eok": 30566.0,
-   "value_eok": 289.0,
-   "volume": 446719,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 64700.0,
+   "pct": 8.38,
+   "mcap_eok": 30852.0,
+   "value_eok": 302.9,
+   "volume": 468270,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
+  },
+  {
+   "name": "LS ELECTRIC",
+   "code": "010120",
+   "market": "KOSPI",
+   "price": 151900.0,
+   "pct": 7.5,
+   "mcap_eok": 227850.0,
+   "value_eok": 1394.3,
+   "volume": 913230,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
+  },
+  {
+   "name": "미래에셋생명",
+   "code": "085620",
+   "market": "KOSPI",
+   "price": 25100.0,
+   "pct": 7.26,
+   "mcap_eok": 33930.0,
+   "value_eok": 791.1,
+   "volume": 3058798,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   }
  ],
  "small_note": "시가총액 300억 이상 5,000억 원 미만 보통주(ETF·ETN 제외) 중 등락률 5.0% 이상이고 거래대금 30억 원 이상인 종목을 거래대금 큰 순으로 상위 20개. 상한가·신규상장·거래 과열 종목이 섞일 수 있음.",
@@ -445,146 +445,146 @@
    "name": "SK하이닉스",
    "code": "000660",
    "market": "KOSPI",
-   "price": 1293000.0,
-   "pct": 2.62,
-   "mcap_eok": 9138912.0,
-   "value_eok": 29813.5,
-   "volume": 2271409,
-   "localTradedAt": "2026-12-02T12:21:24+09:00"
+   "price": 1292000.0,
+   "pct": 2.54,
+   "mcap_eok": 9131844.0,
+   "value_eok": 31800.8,
+   "volume": 2425192,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "삼성전자",
    "code": "005930",
    "market": "KOSPI",
-   "price": 194300.0,
-   "pct": 0.57,
-   "mcap_eok": 11359319.0,
-   "value_eok": 19458.3,
-   "volume": 9808570,
-   "localTradedAt": "2026-12-02T12:21:23+09:00"
+   "price": 194150.0,
+   "pct": 0.49,
+   "mcap_eok": 11350550.0,
+   "value_eok": 21122.0,
+   "volume": 10664429,
+   "localTradedAt": "2026-12-02T12:49:23+09:00"
   },
   {
    "name": "삼성전기",
    "code": "009150",
    "market": "KOSPI",
-   "price": 997000.0,
-   "pct": 5.95,
-   "mcap_eok": 744696.0,
-   "value_eok": 6684.6,
-   "volume": 663511,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 998000.0,
+   "pct": 6.06,
+   "mcap_eok": 745443.0,
+   "value_eok": 7061.6,
+   "volume": 701269,
+   "localTradedAt": "2026-12-02T12:49:23+09:00"
   },
   {
    "name": "SK스퀘어",
    "code": "402340",
    "market": "KOSPI",
-   "price": 839000.0,
-   "pct": 4.22,
-   "mcap_eok": 1106842.0,
-   "value_eok": 4122.2,
-   "volume": 483992,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 842500.0,
+   "pct": 4.66,
+   "mcap_eok": 1111460.0,
+   "value_eok": 4372.6,
+   "volume": 513796,
+   "localTradedAt": "2026-12-02T12:49:22+09:00"
   },
   {
    "name": "삼성전자우",
    "code": "005935",
    "market": "KOSPI",
-   "price": 159700.0,
-   "pct": 1.14,
-   "mcap_eok": 1281387.0,
-   "value_eok": 2915.4,
-   "volume": 1790079,
-   "localTradedAt": "2026-12-02T12:21:22+09:00"
+   "price": 159500.0,
+   "pct": 1.01,
+   "mcap_eok": 1279782.0,
+   "value_eok": 3080.1,
+   "volume": 1893241,
+   "localTradedAt": "2026-12-02T12:49:20+09:00"
   },
   {
    "name": "대원전선",
    "code": "006340",
    "market": "KOSPI",
-   "price": 10860.0,
-   "pct": 28.07,
-   "mcap_eok": 8516.0,
-   "value_eok": 2441.7,
-   "volume": 23333170,
-   "localTradedAt": "2026-12-02T12:22:04+09:00"
+   "price": 10870.0,
+   "pct": 28.18,
+   "mcap_eok": 8524.0,
+   "value_eok": 2511.0,
+   "volume": 23969075,
+   "localTradedAt": "2026-12-02T12:49:19+09:00"
   },
   {
    "name": "주성엔지니어링",
    "code": "036930",
    "market": "KOSDAQ",
-   "price": 166400.0,
-   "pct": 1.65,
-   "mcap_eok": 77345.0,
-   "value_eok": 1541.7,
-   "volume": 906213,
-   "localTradedAt": "2026-12-02T12:22:22+09:00"
+   "price": 167000.0,
+   "pct": 2.02,
+   "mcap_eok": 77623.0,
+   "value_eok": 1613.0,
+   "volume": 948852,
+   "localTradedAt": "2026-12-02T12:50:13+09:00"
   },
   {
    "name": "삼성SDI",
    "code": "006400",
    "market": "KOSPI",
-   "price": 465000.0,
-   "pct": -2.0,
-   "mcap_eok": 374723.0,
-   "value_eok": 1350.9,
-   "volume": 283316,
-   "localTradedAt": "2026-12-02T12:21:22+09:00"
+   "price": 466500.0,
+   "pct": -1.69,
+   "mcap_eok": 375931.0,
+   "value_eok": 1423.3,
+   "volume": 298825,
+   "localTradedAt": "2026-12-02T12:49:22+09:00"
   },
   {
    "name": "LS ELECTRIC",
    "code": "010120",
    "market": "KOSPI",
-   "price": 151100.0,
-   "pct": 6.94,
-   "mcap_eok": 226650.0,
-   "value_eok": 1331.2,
-   "volume": 871632,
-   "localTradedAt": "2026-12-02T12:21:21+09:00"
+   "price": 151900.0,
+   "pct": 7.5,
+   "mcap_eok": 227850.0,
+   "value_eok": 1394.3,
+   "volume": 913230,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "효성중공업",
    "code": "298040",
    "market": "KOSPI",
-   "price": 2102000.0,
-   "pct": 5.89,
-   "mcap_eok": 196002.0,
-   "value_eok": 1149.2,
-   "volume": 53595,
-   "localTradedAt": "2026-12-02T12:21:25+09:00"
+   "price": 2117000.0,
+   "pct": 6.65,
+   "mcap_eok": 197401.0,
+   "value_eok": 1219.7,
+   "volume": 56933,
+   "localTradedAt": "2026-12-02T12:49:25+09:00"
   }
  ],
  "stocks_small_top": [
   {
-   "name": "금호전기",
-   "code": "001210",
-   "market": "KOSPI",
-   "price": 7450.0,
-   "pct": 13.91,
-   "mcap_eok": 948.0,
-   "value_eok": 527.6,
-   "volume": 6949768,
-   "localTradedAt": "2026-12-02T12:22:20+09:00"
-  },
-  {
    "name": "노랑풍선",
    "code": "104620",
    "market": "KOSDAQ",
-   "price": 5170.0,
-   "pct": 14.38,
-   "mcap_eok": 869.0,
-   "value_eok": 504.9,
-   "volume": 10188098,
-   "localTradedAt": "2026-12-02T12:23:21+09:00"
+   "price": 4925.0,
+   "pct": 8.96,
+   "mcap_eok": 828.0,
+   "value_eok": 643.5,
+   "volume": 12892393,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
+  },
+  {
+   "name": "금호전기",
+   "code": "001210",
+   "market": "KOSPI",
+   "price": 7500.0,
+   "pct": 14.68,
+   "mcap_eok": 954.0,
+   "value_eok": 553.8,
+   "volume": 7298181,
+   "localTradedAt": "2026-12-02T12:50:00+09:00"
   },
   {
    "name": "티앤이코리아",
    "code": "0053F0",
    "market": "KOSDAQ",
-   "price": 21300.0,
-   "pct": 17.87,
-   "mcap_eok": 2418.0,
-   "value_eok": 477.8,
-   "volume": 2177367,
-   "localTradedAt": "2026-12-02T12:23:04+09:00"
+   "price": 21700.0,
+   "pct": 20.09,
+   "mcap_eok": 2463.0,
+   "value_eok": 506.6,
+   "volume": 2310732,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
   },
   {
    "name": "KBI메탈",
@@ -593,108 +593,97 @@
    "price": 5090.0,
    "pct": 29.85,
    "mcap_eok": 2223.0,
-   "value_eok": 466.3,
-   "volume": 9907646,
-   "localTradedAt": "2026-12-02T12:22:58+09:00"
+   "value_eok": 468.0,
+   "volume": 9940779,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
   },
   {
    "name": "계양전기",
    "code": "012200",
    "market": "KOSPI",
-   "price": 3330.0,
-   "pct": 17.67,
-   "mcap_eok": 1180.0,
-   "value_eok": 429.0,
-   "volume": 12756822,
-   "localTradedAt": "2026-12-02T12:22:25+09:00"
-  },
-  {
-   "name": "LK삼양",
-   "code": "225190",
-   "market": "KOSDAQ",
-   "price": 5380.0,
-   "pct": 11.16,
-   "mcap_eok": 758.0,
-   "value_eok": 291.9,
-   "volume": 5447365,
-   "localTradedAt": "2026-12-02T12:23:21+09:00"
-  },
-  {
-   "name": "한국화장품제조",
-   "code": "003350",
-   "market": "KOSPI",
-   "price": 15360.0,
-   "pct": 9.32,
-   "mcap_eok": 3481.0,
-   "value_eok": 266.4,
-   "volume": 1783696,
-   "localTradedAt": "2026-12-02T12:22:18+09:00"
-  },
-  {
-   "name": "엠플러스",
-   "code": "259630",
-   "market": "KOSDAQ",
-   "price": 8350.0,
-   "pct": 8.16,
-   "mcap_eok": 1021.0,
-   "value_eok": 266.0,
-   "volume": 2999737,
-   "localTradedAt": "2026-12-02T12:23:22+09:00"
-  },
-  {
-   "name": "세명전기",
-   "code": "017510",
-   "market": "KOSDAQ",
-   "price": 6800.0,
-   "pct": 20.14,
-   "mcap_eok": 1037.0,
-   "value_eok": 241.9,
-   "volume": 3599156,
-   "localTradedAt": "2026-12-02T12:23:23+09:00"
+   "price": 3370.0,
+   "pct": 19.08,
+   "mcap_eok": 1194.0,
+   "value_eok": 452.1,
+   "volume": 13440137,
+   "localTradedAt": "2026-12-02T12:49:21+09:00"
   },
   {
    "name": "비츠로테크",
    "code": "042370",
    "market": "KOSDAQ",
-   "price": 8870.0,
-   "pct": 11.15,
-   "mcap_eok": 2324.0,
-   "value_eok": 237.5,
-   "volume": 2590004,
-   "localTradedAt": "2026-12-02T12:23:03+09:00"
+   "price": 9820.0,
+   "pct": 23.06,
+   "mcap_eok": 2573.0,
+   "value_eok": 392.2,
+   "volume": 4197568,
+   "localTradedAt": "2026-12-02T12:50:20+09:00"
+  },
+  {
+   "name": "LK삼양",
+   "code": "225190",
+   "market": "KOSDAQ",
+   "price": 5280.0,
+   "pct": 9.09,
+   "mcap_eok": 744.0,
+   "value_eok": 303.8,
+   "volume": 5669663,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
+  },
+  {
+   "name": "엠플러스",
+   "code": "259630",
+   "market": "KOSDAQ",
+   "price": 8430.0,
+   "pct": 9.2,
+   "mcap_eok": 1030.0,
+   "value_eok": 270.6,
+   "volume": 3053438,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
+  },
+  {
+   "name": "세명전기",
+   "code": "017510",
+   "market": "KOSDAQ",
+   "price": 6900.0,
+   "pct": 21.91,
+   "mcap_eok": 1052.0,
+   "value_eok": 252.8,
+   "volume": 3758469,
+   "localTradedAt": "2026-12-02T12:50:24+09:00"
   },
   {
    "name": "매드업",
    "code": "0039P0",
    "market": "KOSDAQ",
-   "price": 9960.0,
-   "pct": 11.28,
-   "mcap_eok": 1877.0,
-   "value_eok": 219.0,
-   "volume": 2203963,
-   "localTradedAt": "2026-12-02T12:23:10+09:00"
+   "price": 9870.0,
+   "pct": 10.28,
+   "mcap_eok": 1861.0,
+   "value_eok": 224.8,
+   "volume": 2262845,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
   },
   {
    "name": "제룡산업",
    "code": "147830",
    "market": "KOSDAQ",
-   "price": 6120.0,
-   "pct": 9.09,
-   "mcap_eok": 1224.0,
-   "value_eok": 206.3,
-   "volume": 3289909,
-   "localTradedAt": "2026-12-02T12:23:19+09:00"
+   "price": 6100.0,
+   "pct": 8.73,
+   "mcap_eok": 1220.0,
+   "value_eok": 209.1,
+   "volume": 3335719,
+   "localTradedAt": "2026-12-02T12:50:24+09:00"
   },
   {
    "name": "라온로보틱스",
    "code": "232680",
    "market": "KOSDAQ",
-   "price": 16150.0,
-   "pct": 5.62,
-   "mcap_eok": 2141.0,
-   "value_eok": 197.3,
-   "volume": 1212417,
-   "localTradedAt": "2026-12-02T12:22:59+09:00"
+   "price": 16070.0,
+   "pct": 5.1,
+   "mcap_eok": 2130.0,
+   "value_eok": 202.6,
+   "volume": 1245627,
+   "localTradedAt": "2026-12-02T12:50:25+09:00"
   },
   {
    "name": "오텍",
@@ -703,20 +692,20 @@
    "price": 2550.0,
    "pct": 18.06,
    "mcap_eok": 702.0,
-   "value_eok": 179.3,
-   "volume": 6798569,
-   "localTradedAt": "2026-12-02T12:23:21+09:00"
+   "value_eok": 181.8,
+   "volume": 6896723,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
   },
   {
    "name": "제일일렉트릭",
    "code": "199820",
    "market": "KOSDAQ",
-   "price": 6520.0,
-   "pct": 7.41,
-   "mcap_eok": 1449.0,
-   "value_eok": 153.8,
-   "volume": 2278845,
-   "localTradedAt": "2026-12-02T12:23:16+09:00"
+   "price": 6590.0,
+   "pct": 8.57,
+   "mcap_eok": 1464.0,
+   "value_eok": 158.5,
+   "volume": 2350346,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
   },
   {
    "name": "선도전기",
@@ -725,9 +714,9 @@
    "price": 4095.0,
    "pct": 30.0,
    "mcap_eok": 737.0,
-   "value_eok": 139.8,
-   "volume": 3543559,
-   "localTradedAt": "2026-12-02T12:22:23+09:00"
+   "value_eok": 140.4,
+   "volume": 3558683,
+   "localTradedAt": "2026-12-02T12:50:06+09:00"
   },
   {
    "name": "티씨머티리얼즈",
@@ -736,42 +725,53 @@
    "price": 4070.0,
    "pct": 10.9,
    "mcap_eok": 1532.0,
-   "value_eok": 134.8,
-   "volume": 3257630,
-   "localTradedAt": "2026-12-02T12:23:15+09:00"
+   "value_eok": 139.2,
+   "volume": 3363192,
+   "localTradedAt": "2026-12-02T12:50:21+09:00"
   },
   {
    "name": "가온칩스",
    "code": "399720",
    "market": "KOSDAQ",
-   "price": 37350.0,
-   "pct": 11.33,
-   "mcap_eok": 4429.0,
-   "value_eok": 130.0,
-   "volume": 338368,
-   "localTradedAt": "2026-12-02T12:22:23+09:00"
+   "price": 37100.0,
+   "pct": 10.58,
+   "mcap_eok": 4400.0,
+   "value_eok": 133.8,
+   "volume": 348417,
+   "localTradedAt": "2026-12-02T12:50:20+09:00"
   },
   {
    "name": "화신정공",
    "code": "126640",
    "market": "KOSDAQ",
-   "price": 2710.0,
-   "pct": 5.86,
-   "mcap_eok": 950.0,
-   "value_eok": 121.9,
-   "volume": 4192785,
-   "localTradedAt": "2026-12-02T12:23:22+09:00"
+   "price": 2720.0,
+   "pct": 6.25,
+   "mcap_eok": 954.0,
+   "value_eok": 123.3,
+   "volume": 4245799,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
+  },
+  {
+   "name": "동양고속",
+   "code": "084670",
+   "market": "KOSPI",
+   "price": 38450.0,
+   "pct": 5.05,
+   "mcap_eok": 1113.0,
+   "value_eok": 119.2,
+   "volume": 315288,
+   "localTradedAt": "2026-12-02T12:49:20+09:00"
   },
   {
    "name": "뉴파워프라즈마",
    "code": "144960",
    "market": "KOSDAQ",
-   "price": 10870.0,
-   "pct": 6.88,
-   "mcap_eok": 4749.0,
-   "value_eok": 100.3,
-   "volume": 919318,
-   "localTradedAt": "2026-12-02T12:22:20+09:00"
+   "price": 10910.0,
+   "pct": 7.28,
+   "mcap_eok": 4767.0,
+   "value_eok": 105.1,
+   "volume": 963364,
+   "localTradedAt": "2026-12-02T12:50:22+09:00"
   }
  ],
  "sample_record": {
@@ -781,20 +781,20 @@
   "reutersCode": "005930",
   "stockName": "삼성전자",
   "sosok": "0",
-  "closePrice": "194,300",
-  "compareToPreviousClosePrice": "1,100",
+  "closePrice": "194,150",
+  "compareToPreviousClosePrice": "950",
   "compareToPreviousPrice": {
    "code": "2",
    "text": "상승",
    "name": "RISING"
   },
-  "fluctuationsRatio": "0.57",
-  "accumulatedTradingVolume": "9,808,570",
-  "accumulatedTradingValue": "1,945,829",
-  "accumulatedTradingValueKrwHangeul": "1조 9,458억원",
-  "localTradedAt": "2026-12-02T12:21:23+09:00",
-  "marketValue": "11,359,319",
-  "marketValueHangeul": "1,135조 9,319억원",
+  "fluctuationsRatio": "0.49",
+  "accumulatedTradingVolume": "10,664,429",
+  "accumulatedTradingValue": "2,112,201",
+  "accumulatedTradingValueKrwHangeul": "2조 1,122억원",
+  "localTradedAt": "2026-12-02T12:49:23+09:00",
+  "marketValue": "11,350,550",
+  "marketValueHangeul": "1,135조 550억원",
   "nav": "N/A",
   "threeMonthEarningRate": "N/A",
   "marketStatus": "OPEN",
@@ -816,40 +816,40 @@
    "closePriceSendTime": "1630",
    "nameKor": "코스피",
    "nameEng": "KOSPI",
-   "name": "KOSPI",
    "stockType": "domestic",
    "nationCode": "KOR",
-   "nationName": "대한민국"
+   "nationName": "대한민국",
+   "name": "KOSPI"
   },
   "endUrl": "https://m.stock.naver.com/domestic/stock/005930",
   "newPcUrl": "https://stock.naver.com/domestic/stock/005930",
   "overMarketPriceInfo": {
    "tradingSessionType": "REGULAR_MARKET",
    "overMarketStatus": "OPEN",
-   "overPrice": "194,300",
+   "overPrice": "194,100",
    "compareToPreviousPrice": {
     "code": "2",
     "text": "상승",
     "name": "RISING"
    },
-   "compareToPreviousClosePrice": "1,100",
-   "fluctuationsRatio": "0.57",
-   "localTradedAt": "2026-12-02T12:21:55.817+09:00",
+   "compareToPreviousClosePrice": "900",
+   "fluctuationsRatio": "0.47",
+   "localTradedAt": "2026-12-02T12:49:29.264+09:00",
    "tradeStopType": {
     "code": "1",
     "text": "운영.Trading",
     "name": "TRADING"
    },
-   "overPriceRaw": "194300",
-   "compareToPreviousClosePriceRaw": "1100"
+   "overPriceRaw": "194100",
+   "compareToPreviousClosePriceRaw": "900"
   },
   "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
   "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
   "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-  "accumulatedTradingValueRaw": "1945829000000",
-  "marketValueRaw": "1135931933534400",
-  "compareToPreviousClosePriceRaw": "1100",
-  "closePriceRaw": "194300",
-  "accumulatedTradingVolumeRaw": "9808570"
+  "compareToPreviousClosePriceRaw": "950",
+  "closePriceRaw": "194150",
+  "accumulatedTradingVolumeRaw": "10664429",
+  "accumulatedTradingValueRaw": "2112201000000",
+  "marketValueRaw": "1135054991743200"
  }
 }
