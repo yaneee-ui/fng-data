@@ -1,5 +1,5 @@
 {
- "asof_kst": "2026-12-05 00:14",
+ "asof_kst": "2026-12-05 00:16",
  "date": "2026-12-04",
  "last_traded_kst": "2026-12-04 20:20",
  "marketStatus": "CLOSE",
@@ -670,10 +670,10 @@
   "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/005930_interest.png",
   "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock005930.svg",
   "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock005930.png",
-  "marketValueRaw": "1116054586267200",
+  "accumulatedTradingVolumeRaw": "26062392",
   "accumulatedTradingValueRaw": "5167137000000",
-  "compareToPreviousClosePriceRaw": "-10100",
+  "marketValueRaw": "1116054586267200",
   "closePriceRaw": "190900",
-  "accumulatedTradingVolumeRaw": "26062392"
+  "compareToPreviousClosePriceRaw": "-10100"
  }
 }
