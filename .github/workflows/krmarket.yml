@@ -5,6 +5,8 @@ on:
     - cron: "31 6 * * 1-5"   # 한국 15:31 (정규장 마감 직후, 시간외 거래 반영 전)
     - cron: "36 6 * * 1-5"   # 15:36 재시도
     - cron: "55 6 * * 1-5"   # 15:55 최후 재시도(정규장 스냅샷이 없을 때만 기록)
+    # ↑ GitHub 예약은 몇 시간씩 늦어질 수 있어 '예비'로만 둔다.
+    #   주 실행은 cron-job.org가 평일 15:35(KST)에 workflow_dispatch로 직접 호출한다.
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -105,6 +107,10 @@ jobs:
           sec, status = sectors()
           stk, sml, sample = stocks()
           print("sectors", len(sec), "stocks(>=5000억)", len(stk), "small(300~5000억)", len(sml), "marketStatus", status)
+          if status == "PREOPEN":
+              # 예약 실행이 다음 날 아침(장 시작 전)으로 밀리면 거래대금이 0으로 초기화돼 종목이 0개가 된다.
+              # 이때는 실패로 끝내지 말고 기존 파일을 그대로 둔다.
+              print("market PREOPEN (late run); keep existing file"); sys.exit(0)
           if len(sec) < 30 or len(stk) < 50:
               print("parse looks wrong; abort"); sys.exit(1)
 
@@ -133,6 +139,9 @@ jobs:
           else:
               snap = "krx_close"
           print("trade_date", trade_date, "last_traded", last.isoformat(), "snapshot", snap)
+          if snap == "intraday":
+              # 장중에 돌면 전 거래일 마감 기록을 장중 값으로 덮어쓰게 되므로 건너뛴다.
+              print("intraday run; keep existing file"); sys.exit(0)
           try:
               old = json.load(open("data/kr_market.json"))
               if old.get("date") == trade_date and old.get("snapshot") == "krx_close" and snap != "krx_close":
